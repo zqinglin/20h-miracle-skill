@@ -17,7 +17,7 @@
 数学记号采用简洁、统一的符号，避免程序变量式命名、冗长英文下标和无必要的多层上下标。首次定义含义；必要索引仍保留，不以简短牺牲消歧。详细示例见完整写作规范的 Method 部分。
 
 ## Experiments
-每个实验按 What is evaluated? → What is observed? → What does it demonstrate? 组织，避免重复表格数字。消融明确控制变量和比较对象；同一控制条件无需反复解释。观察、解释与研究意义的强度应与证据匹配。
+每个实验按 What is evaluated? → What is observed? → What does it demonstrate? 组织，选择支撑结论的关键数字，避免逐项复述表格。若移出辅助数字仍能理解论述并判断依据是否充分，可将其放入图表或补充材料。消融明确控制变量和比较对象；同一控制条件无需反复解释。观察、解释与研究意义的强度应与证据匹配。
 
 ## Abstract
 优先沿 Motivation → Limitation → Method → Key Mechanism → Theory → Results 组织，仅包含实际存在的内容。保留原摘要大致字数和已确认结构；局部更新结果不必整体重写。不堆叠实验细节，不写成贡献清单。主要定量结果使用核实的主实验工作点。
