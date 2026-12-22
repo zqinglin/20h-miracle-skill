@@ -1,5 +1,7 @@
 # 20h Miracle Skill
 
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+
 **源于一次距离 CVPR 截稿不到 20 小时、通过对话从零完成论文写作的经历，将其中的写作经验与偏好整理为可复用的学术写作 skill。**
 
 *Born from completing the writing of a CVPR paper from scratch through conversation with less than 20 hours before the deadline—a reusable academic writing skill built from that writing experience and the preferences developed along the way.*
